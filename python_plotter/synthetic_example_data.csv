@@ -1,0 +1,12 @@
+voltage_v,current_a,label
+0.00,0.000000000,synthetic_example_not_measured
+0.10,0.000000001,synthetic_example_not_measured
+0.20,0.000000004,synthetic_example_not_measured
+0.30,0.000000020,synthetic_example_not_measured
+0.40,0.000000120,synthetic_example_not_measured
+0.50,0.000000800,synthetic_example_not_measured
+0.60,0.000004500,synthetic_example_not_measured
+0.70,0.000020000,synthetic_example_not_measured
+0.80,0.000075000,synthetic_example_not_measured
+0.90,0.000200000,synthetic_example_not_measured
+1.00,0.000420000,synthetic_example_not_measured

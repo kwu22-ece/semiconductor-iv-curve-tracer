@@ -1,0 +1,11 @@
+item,quantity,part_type,example_part,notes
+1,1,microcontroller board,Raspberry Pi Pico or ESP32 dev board,Exact board not selected
+2,1,rail-to-rail op amp,MCP6002 or TLV9062,Example only; verify input range and offset
+3,3,precision resistor,0.1% metal film,For current sensing and calibration checks
+4,1,DAC or PWM filter,MCP4725 or RC low-pass,Optional depending on MCU capability
+5,1,external ADC,ADS1115 or similar,Optional for higher resolution
+6,1,breadboard or prototype PCB,N/A,For early low-voltage tests
+7,1,DUT connector,screw terminal or header,Needs clear polarity labeling
+8,1,protection diode array,low-leakage clamp,Optional ADC input protection
+9,1,current-limit resistor set,assorted values,Use during diode and LED tests
+10,1,USB cable,N/A,Power and serial data connection
