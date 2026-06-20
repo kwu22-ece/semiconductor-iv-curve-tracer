@@ -10,7 +10,7 @@ This repository is structured as a serious engineering prototype, not a complete
 
 ## Planned Features
 
-- Programmable voltage or current sweep for low-power devices.
+- Programmable voltage or current sweep for low-power devices. 
 - Current sensing through a precision resistor and analog front end.
 - ADC-based voltage and current measurement.
 - CSV export over serial for Python plotting.
